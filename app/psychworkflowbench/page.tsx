@@ -132,6 +132,7 @@ export default function PsychWorkflowBenchPage() {
               The reference records what the packet establishes at the encounter date. Each question asks about a specific
               claim, omission or unresolved discrepancy in the note. Each failure has a severity and a retest criterion.
             </p>
+            <p>For a shorter, separate example, <Link className="text-link" href="/writing/booked-or-attended">review a single appointment</Link> and see which sentence the chart supports.</p>
             <a className="text-link" href="/psychworkflowbench/sample.html#metrics">View the nine measures and their denominators <span aria-hidden="true">→</span></a>
           </div>
           <div className="record-list">

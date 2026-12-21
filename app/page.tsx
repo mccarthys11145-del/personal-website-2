@@ -19,16 +19,16 @@ export const metadata: Metadata = {
 
 const writing = [
   {
+    href: "/writing/booked-or-attended",
+    title: "Booked or attended?",
+    text: "Edit a handoff using three versions of a fictional record. A single verb determines whether follow-up looks finished.",
+    kind: "Interactive exercise",
+  },
+  {
     href: "/writing/how-to-read-health-claims-and-evidence",
     title: "How to Read Health Claims and Evidence",
     text: "A worked example of what changes when a study reports absolute risk alongside relative risk.",
     kind: "Research guide",
-  },
-  {
-    href: "/briefing/mental-health-theology",
-    title: "Mental Health Is the New Theology of the West",
-    text: "A filmed argument about the authority that psychiatric language has acquired in public life.",
-    kind: "Video briefing",
   },
   {
     href: "/writing/audhd-psychiatric-ontology",
@@ -45,7 +45,7 @@ export default function HomePage() {
     "@id": "https://www.stephenmccarthypa.com/#profilepage",
     url: "https://www.stephenmccarthypa.com/",
     name: "Stephen McCarthy",
-    dateModified: "2026-11-10",
+    dateModified: "2026-12-21",
     inLanguage: "en-US",
     mainEntity: { "@id": "https://www.stephenmccarthypa.com/#person" },
     isPartOf: { "@id": "https://www.stephenmccarthypa.com/#website" },
@@ -59,14 +59,14 @@ export default function HomePage() {
           <div>
             <p className="eyebrow">Physician assistant · Allentown, Pennsylvania</p>
             <h1 id="profile-name">Stephen McCarthy</h1>
-            <p className={styles.lead}>I practice psychiatry and test the AI systems that write clinical notes.</p>
+            <p className={styles.lead}>I test how AI systems turn clinical records into notes.</p>
             <p className={styles.summary}>
-              I bring more than 11 years of psychiatric experience to documentation review. A medication can stay on a
-              chart long after someone stops taking it. I test whether a system carries that mistake into the next note.
+              My background is in psychiatry and addiction treatment. I use fictional records to show how a summary
+              can turn a plan into a fact, and how to catch that mistake before the next handoff.
             </p>
             <div className="button-row">
               <a className="button primary" href="/psychworkflowbench/sample.html">Read the sample report</a>
-              <Link className="button secondary" href="/about">Clinical background</Link>
+              <Link className="button secondary" href="/writing/booked-or-attended">Try a chart review</Link>
             </div>
           </div>
           <Image className={styles.portrait} src="/stephen-mccarthy-portrait.webp" alt="Stephen McCarthy"

@@ -4,10 +4,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const base = "https://www.stephenmccarthypa.com"
   const currentRevision = new Date("2026-11-10T00:00:00-05:00")
 
+  const decemberRevision = new Date("2026-12-21T15:45:00-05:00")
   return [
+    { url: `${base}/writing/booked-or-attended`, lastModified: decemberRevision, changeFrequency: "yearly", priority: 0.85 },
     { url: `${base}/writing/how-to-read-health-claims-and-evidence`, lastModified: currentRevision, changeFrequency: "yearly", priority: 0.9 },
-    { url: `${base}/`, lastModified: currentRevision, changeFrequency: "monthly", priority: 1 },
-    { url: `${base}/about`, lastModified: currentRevision, changeFrequency: "yearly", priority: 0.8 },
+    { url: `${base}/`, lastModified: decemberRevision, changeFrequency: "monthly", priority: 1 },
+    { url: `${base}/about`, lastModified: decemberRevision, changeFrequency: "yearly", priority: 0.8 },
     {
       url: `${base}/consulting`,
       lastModified: currentRevision,
@@ -16,7 +18,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${base}/psychworkflowbench`,
-      lastModified: currentRevision,
+      lastModified: decemberRevision,
       changeFrequency: "monthly",
       priority: 0.95,
     },
@@ -32,8 +34,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly",
       priority: 0.9,
     },
-    { url: `${base}/professional-record`, lastModified: currentRevision, changeFrequency: "monthly", priority: 0.9 },
-    { url: `${base}/writing`, lastModified: currentRevision, changeFrequency: "monthly", priority: 0.8 },
+    { url: `${base}/professional-record`, lastModified: decemberRevision, changeFrequency: "monthly", priority: 0.9 },
+    { url: `${base}/writing`, lastModified: decemberRevision, changeFrequency: "monthly", priority: 0.8 },
     {
       url: `${base}/writing/audhd-psychiatric-ontology`,
       lastModified: currentRevision,
@@ -46,7 +48,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "yearly",
       priority: 0.9,
     },
-    { url: `${base}/profiles-and-sources`, lastModified: currentRevision, changeFrequency: "monthly", priority: 0.8 },
+    { url: `${base}/profiles-and-sources`, lastModified: decemberRevision, changeFrequency: "monthly", priority: 0.8 },
     { url: `${base}/contact`, lastModified: currentRevision, changeFrequency: "monthly", priority: 0.75 },
   ]
 }
