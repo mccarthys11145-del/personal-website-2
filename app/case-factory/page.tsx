@@ -6,7 +6,7 @@ import { createPageMetadata } from "@/lib/site-metadata"
 export const metadata = createPageMetadata({
   title: "Private Clinical AI Benchmark Case Factory",
   description:
-    "A clinician guided workflow for converting authorized psychiatric source patterns into synthetic benchmark cases, structured truth states, scoring rubrics, and private regression suites.",
+    "See how a clinician builds fictional psychiatric cases from authorized patterns, documents the evidence and scores AI summaries against the record.",
   path: "/case-factory",
 })
 

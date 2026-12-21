@@ -50,7 +50,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "yearly",
       priority: 0.9,
     },
-    { url: `${base}/profiles-and-sources`, lastModified: comparisonRevision, changeFrequency: "monthly", priority: 0.8 },
+    { url: `${base}/profiles-and-sources`, lastModified: new Date("2026-12-21T18:20:24-05:00"), changeFrequency: "monthly", priority: 0.8 },
     { url: `${base}/contact`, lastModified: currentRevision, changeFrequency: "monthly", priority: 0.75 },
   ]
 }

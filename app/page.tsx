@@ -7,7 +7,7 @@ import { createPageMetadata } from "@/lib/site-metadata"
 
 const title = "Stephen McCarthy | Psychiatry and Clinical AI Evaluation"
 const description =
-  "Stephen McCarthy is a physician assistant in Allentown, Pennsylvania. Explore his work testing psychiatric documentation systems and his writing on clinical evidence."
+  "Stephen McCarthy is a physician assistant in Allentown, Pennsylvania. Explore his work on clinical AI, psychiatric documentation and health evidence."
 
 const homeMetadata = createPageMetadata({ title, description, path: "/" })
 export const metadata: Metadata = {

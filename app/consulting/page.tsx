@@ -7,7 +7,7 @@ import { createPageMetadata } from "@/lib/site-metadata"
 export const metadata = createPageMetadata({
   title: "Clinical AI Red Team Testing and Benchmarking",
   description:
-    "Independent behavioral health AI red team testing, model benchmarking, longitudinal psychiatric record synthesis evaluation, and clinical failure analysis by Stephen McCarthy, PA-C.",
+    "Stephen McCarthy tests behavioral health AI systems against psychiatric records to find missed follow-ups, medication errors and unsupported claims.",
   path: "/consulting",
 })
 
