@@ -45,7 +45,7 @@ export default function HomePage() {
     "@id": "https://www.stephenmccarthypa.com/#profilepage",
     url: "https://www.stephenmccarthypa.com/",
     name: "Stephen McCarthy",
-    dateModified: "2026-12-21",
+    dateModified: "2026-12-21T15:56:42-05:00",
     inLanguage: "en-US",
     mainEntity: { "@id": "https://www.stephenmccarthypa.com/#person" },
     isPartOf: { "@id": "https://www.stephenmccarthypa.com/#website" },

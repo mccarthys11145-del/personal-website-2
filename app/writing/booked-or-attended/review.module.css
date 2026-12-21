@@ -147,3 +147,36 @@
   .progress, .below, .tabs, .download { display: none; }
   .feedback, .desk, .tally { break-inside: avoid; }
 }
+
+.walkthrough {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(205px, 37%);
+  gap: clamp(1.3rem, 4vw, 2.5rem);
+  margin-block: 2.65rem;
+  padding-block: 2.3rem;
+  border-block: 1px solid var(--rule);
+  align-items: start;
+}
+.walkthrough video {
+  width: 100%;
+  height: auto;
+  max-width: 320px;
+  justify-self: center;
+  aspect-ratio: 9 / 16;
+  background: #0d2c2f;
+  border-radius: .45rem;
+}
+.watchCopy { min-width: 0; }
+.walkthrough .watchCopy h2 { font-size: clamp(1.85rem, 3.4vw, 2.5rem); line-height: 1.12; text-wrap: balance; margin-block: .8rem 1.1rem; }
+.watchCopy p:not(:global(.eyebrow)) { line-height: 1.6; margin-block: .95rem; }
+.walkthrough summary { cursor: pointer; font-weight: 680; color: var(--sea); padding: .75rem 0; }
+.walkthrough details { border-block: 1px solid var(--rule); }
+.walkthrough summary:focus-visible, .walkthrough video:focus-visible { outline: 3px solid #a64b12; outline-offset: 5px; }
+.watchCopy p.moreVideo { font-size: .92rem; }
+@media (max-width: 670px) {
+  .walkthrough { grid-template-columns: minmax(0, 1fr); gap: 1rem; }
+}
+@media print {
+  .walkthrough { display: block; padding-block: 1rem; }
+  .walkthrough video, .walkthrough .moreVideo { display: none; }
+}

@@ -10,12 +10,26 @@ const title = "Booked or attended? A clinical AI documentation exercise"
 const description = "Check three fictional records with Stephen McCarthy. See what a booking proves, how a later note changes a handoff and why a score of 3/4 can still require revision."
 const path = "/writing/booked-or-attended"
 const base = "https://www.stephenmccarthypa.com"
-const published = "2026-12-21"
+const published = "2026-12-21T15:56:42-05:00"
+const updated = "2026-12-21T16:37:33-05:00"
+const film = "/media/appointment"
+const shortVideo = {
+  "@type": "VideoObject",
+  "@id": base + path + "#walkthrough",
+  name: "Booked or attended? Three fictional handoffs",
+  description: "A captioned example of how a booking, a cancellation and a signed note change what a summary can say.",
+  thumbnailUrl: [base + film + "/cover.jpg"],
+  uploadDate: "2026-12-21T21:16:57Z",
+  contentUrl: base + film + "/booked-or-attended.mp4",
+  duration: "PT41S",
+  inLanguage: "en-US",
+  author: { "@id": base + "/#person", "@type": "Person", name: "Stephen McCarthy", url: base + "/about" },
+}
 const share = { url: "/appointment-review.png", width: 1200, height: 630, alt: "Booked or attended? Three fictional records, one decision about the evidence." }
 const defaults = createPageMetadata({ title, description, path })
 export const metadata: Metadata = {
   ...defaults,
-  openGraph: { ...defaults.openGraph, type: "article", publishedTime: published, authors: [base + "/about"], images: [share] },
+  openGraph: { ...defaults.openGraph, type: "article", publishedTime: published, modifiedTime: updated, authors: [base + "/about"], images: [share] },
   twitter: { ...defaults.twitter, images: [share] },
 }
 
@@ -24,7 +38,7 @@ export default function AppointmentReview() {
     <article className={styles.page}>
       <JsonLd data={{
         "@context": "https://schema.org", "@type": "Article", headline: title, description,
-        url: base + path, mainEntityOfPage: base + path, datePublished: published, dateModified: published,
+        url: base + path, mainEntityOfPage: base + path, datePublished: published, dateModified: updated, video: shortVideo,
         author: { "@type": "Person", "@id": base + "/#person", name: "Stephen McCarthy", url: base + "/about" },
         image: base + share.url, inLanguage: "en-US", articleSection: "Clinical AI evaluation",
       }} />
@@ -69,6 +83,29 @@ export default function AppointmentReview() {
           The reverse error matters too. If the summary keeps saying “unknown” after a visit note arrives, the next
           reader may spend time chasing information already in the chart. A useful test has to catch both mistakes.
         </p>
+        <section id="walkthrough" className={styles.walkthrough} aria-labelledby="watch-title">
+          <div className={styles.watchCopy}>
+            <p className="eyebrow">Watch · 41 seconds</p>
+            <h2 id="watch-title">Follow the wording from one record to the next</h2>
+            <p>The captions show which entry changes the handoff. You can watch with the sound off.</p>
+            <details>
+              <summary>Read the transcript</summary>
+              <p>In a fictional handoff, the schedule says “booked.” A draft says “attended.” Which word fits?</p>
+              <p>On June 2, someone placed a referral for occupational therapy. On June 4, the desk booked a June 10 visit. It’s June 14. Did the visit happen?</p>
+              <p><strong>A.</strong> The record ends with a booking. Attendance is unconfirmed. A missing note can’t establish a no-show.</p>
+              <p><strong>B.</strong> On June 9, the clinic cancelled the visit. Someone requested a new date. The chart gives no new date.</p>
+              <p><strong>C.</strong> A signed June 10 note confirms attendance. Now the draft can say the visit took place.</p>
+              <p>Check the verb in the draft. What supports “attended”? If you can’t point to evidence, say what’s still unknown. Try the three versions above.</p>
+            </details>
+            <p className={styles.moreVideo}><a href={film + "/booked-or-attended.mp4"}>Open the video file</a> · <a href="https://www.linkedin.com/feed/update/urn:li:activity:7540887946049236992/">LinkedIn post</a></p>
+          </div>
+          <video width={720} height={1280} preload="none" poster={film + "/cover.jpg"} controls playsInline
+            aria-label="Booked or attended? An illustrated review of three fictional handoffs">
+            <source src={film + "/booked-or-attended.mp4"} type="video/mp4" />
+            <track kind="captions" src={film + "/en.vtt"} srcLang="en" label="English" />
+            <a href={film + "/booked-or-attended.mp4"}>Watch the 41-second video</a>
+          </video>
+        </section>
         <h2>Change one piece of evidence</h2>
         <p>
           Start with the same two entries and the same question. In record A, stop after scheduling. In record B,
@@ -111,6 +148,7 @@ export default function AppointmentReview() {
           Published with AI assistance. All entries and draft sentences are fictional. The activity teaches documentation review and
           provides no patient-specific advice. It is separate from the six cases in <Link href="/psychworkflowbench">PsychWorkflowBench</Link>.
         </p>
+        <p>For a second exercise, compare two drafts that both earned nine points out of ten. <a href="https://trainwreck-bench.mccarthys11145.chatgpt.site/resources/two-nineties.html">Which one could stop a referral?</a></p>
         <Link className="text-link" href="/writing">More writing by Stephen McCarthy →</Link>
       </div>
     </article>
