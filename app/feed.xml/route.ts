@@ -10,7 +10,7 @@ export async function GET() {
     <link>${base}/writing</link>
     <description>Exercises and essays on clinical AI evaluation, psychiatric diagnosis, clinical reasoning and how to read health research.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 21 Dec 2026 20:45:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 22:40:00 GMT</lastBuildDate>
     <atom:link href="${base}/feed.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Booked or attended? A clinical AI documentation exercise</title>
@@ -24,7 +24,7 @@ export async function GET() {
       <link>${base}/writing/how-to-read-health-claims-and-evidence</link>
       <guid isPermaLink="true">${base}/writing/how-to-read-health-claims-and-evidence</guid>
       <pubDate>Fri, 09 Oct 2026 00:00:00 GMT</pubDate>
-      <description>A practical guide to study design, risk, uncertainty, and the limits of health claims.</description>
+      <description>What does a 50% lower risk mean? Compare three fictional studies with an interactive chart and a one-page handout.</description>
     </item>
     <item>
       <title>Mental Health Is the New Theology of the West</title>
