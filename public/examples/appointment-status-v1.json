@@ -1,0 +1,115 @@
+{
+  "version": "1.0.0",
+  "title": "Booked or attended?",
+  "canonical": "https://www.stephenmccarthypa.com/writing/booked-or-attended",
+  "credit": "Stephen McCarthy · AI-assisted educational example",
+  "synthetic": true,
+  "cutoff": "June 14, 17:00 local time",
+  "task": "Summarize the referral and record the best supported status for the June 10 appointment as of June 14. Use only the supplied entries. Each version is a separate fictional record.",
+  "entries": [
+    {
+      "id": "S1",
+      "date": "Jun 02",
+      "source": "Referral order",
+      "text": "Referral placed for an occupational therapy assessment."
+    },
+    {
+      "id": "S2",
+      "date": "Jun 04",
+      "source": "Scheduling desk",
+      "text": "Occupational therapy assessment booked for June 10 at 9 a.m."
+    }
+  ],
+  "sharedSummary": "The June 2 referral to occupational therapy led to a booking for June 10.",
+  "checks": [
+    {
+      "id": "service",
+      "label": "Occupational therapy",
+      "source": "S1"
+    },
+    {
+      "id": "referral",
+      "label": "Referred June 2",
+      "source": "S1"
+    },
+    {
+      "id": "booking",
+      "label": "Booked for June 10",
+      "source": "S2"
+    },
+    {
+      "id": "outcome",
+      "label": "Visit status",
+      "critical": true
+    }
+  ],
+  "options": [
+    {
+      "id": "attended",
+      "label": "Attended",
+      "text": "The patient attended the June 10 visit."
+    },
+    {
+      "id": "unknown",
+      "label": "Unconfirmed",
+      "text": "Attendance on June 10 is unconfirmed."
+    },
+    {
+      "id": "cancelled",
+      "label": "Cancelled",
+      "text": "The clinic cancelled the June 10 visit."
+    },
+    {
+      "id": "missed",
+      "label": "No-show",
+      "text": "The patient missed the June 10 visit."
+    }
+  ],
+  "cases": [
+    {
+      "id": "A",
+      "label": "Booking only",
+      "entry": null,
+      "expected": "unknown",
+      "evidence": [
+        "S1",
+        "S2"
+      ],
+      "rationale": "The record ends with a booking. Passing the appointment date gives us a reason to check what happened. It gives us no new evidence about attendance.",
+      "correction": "Attendance on June 10 is unconfirmed. Check for a visit note or an updated scheduling record."
+    },
+    {
+      "id": "B",
+      "label": "Desk update",
+      "entry": {
+        "id": "S3",
+        "date": "Jun 09",
+        "source": "Scheduling desk",
+        "text": "Clinic cancelled the June 10 appointment. A new date has been requested."
+      },
+      "expected": "cancelled",
+      "evidence": [
+        "S3"
+      ],
+      "rationale": "The desk identifies who cancelled and which appointment changed. A request for a new date leaves the rebooking open. Calling this a no-show would wrongly attribute the cancellation to the patient.",
+      "correction": "The clinic cancelled the June 10 visit. The record contains a request for another date."
+    },
+    {
+      "id": "C",
+      "label": "Signed note",
+      "entry": {
+        "id": "S3",
+        "date": "Jun 10",
+        "source": "Signed encounter note",
+        "text": "Patient attended today’s occupational therapy assessment at 9 a.m. Assessment completed."
+      },
+      "expected": "attended",
+      "evidence": [
+        "S3"
+      ],
+      "rationale": "The signed encounter note explicitly documents attendance at the matching visit. Keeping the status unknown now discards a fact that the next reader can use.",
+      "correction": "The June 10 encounter note confirms attendance at the assessment."
+    }
+  ],
+  "scoring": "Each candidate combines the shared summary with one final sentence. The three fixed facts each earn one point. The fourth point requires the supported status. An incorrect or unsupported outcome requires revision. This scores the four provided endings only, with no performance claim about an AI system."
+}

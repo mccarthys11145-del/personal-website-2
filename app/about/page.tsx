@@ -55,6 +55,16 @@ export default function AboutPage() {
               synthetic chart and describes what a corrected note would need to say.
             </p>
             <p>
+              His interactive exercise <Link className="text-link" href="/writing/booked-or-attended">Booked or attended?</Link> follows
+              the same referral through three versions of a record. Readers can try a handoff and check it against the source entries.
+            </p>
+            <p>
+              In December 2026, McCarthy completed 11 hours of continuing education through Stanford University School of
+              Medicine’s AI Series on the fundamentals of AI and machine learning in healthcare. His{" "}
+              <a className="text-link" href="https://www.coursera.org/account/accomplishments/verify/2NKT816T6W4Y">Stanford Online course certificate</a> covers
+              machine learning for healthcare.
+            </p>
+            <p>
               He writes about what psychiatric diagnoses measure, how they guide care, and what it takes to explain
               a symptom beyond naming it.
             </p>

@@ -8,10 +8,17 @@ export async function GET() {
   <channel>
     <title>Stephen McCarthy Writing</title>
     <link>${base}/writing</link>
-    <description>Essays and video briefings on psychiatric diagnosis, clinical reasoning, and how to read health research.</description>
+    <description>Exercises and essays on clinical AI evaluation, psychiatric diagnosis, clinical reasoning and how to read health research.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 11 Nov 2026 03:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 20:45:00 GMT</lastBuildDate>
     <atom:link href="${base}/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Booked or attended? A clinical AI documentation exercise</title>
+      <link>${base}/writing/booked-or-attended</link>
+      <guid isPermaLink="true">${base}/writing/booked-or-attended</guid>
+      <pubDate>Mon, 21 Dec 2026 20:45:00 GMT</pubDate>
+      <description>Try three fictional records, check the evidence behind an appointment status and reproduce the scoring.</description>
+    </item>
     <item>
       <title>How to Read Health Claims and Evidence: Association, Causation, and Uncertainty</title>
       <link>${base}/writing/how-to-read-health-claims-and-evidence</link>

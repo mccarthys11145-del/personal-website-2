@@ -2,6 +2,10 @@
 
 This repository contains the consolidated production site for `www.stephenmccarthypa.com`.
 
+## Interactive documentation example
+
+[Booked or attended?](https://www.stephenmccarthypa.com/writing/booked-or-attended) lets readers review three versions of a fictional referral. The [reproducibility notes](examples/appointment-status/README.md) explain the versioned fixture and local scoring check.
+
 ## Editorial standard
 
 The site provides a concise professional profile and writing archive.

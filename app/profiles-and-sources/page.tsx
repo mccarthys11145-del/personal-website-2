@@ -10,6 +10,16 @@ export const metadata = createPageMetadata({
 
 const profiles = [
   {
+    name: "GitHub",
+    description: "Evaluation examples and research tools",
+    href: "https://github.com/mccarthys11145-del",
+  },
+  {
+    name: "BrandYourself",
+    description: "Professional background and writing",
+    href: "https://stephenmccarthypa.brandyourself.com/",
+  },
+  {
     name: "LinkedIn",
     description: "Professional profile",
     href: "https://www.linkedin.com/in/stephenmccarthypa",
@@ -31,7 +41,7 @@ const profiles = [
   },
   {
     name: "About.me",
-    description: "Identity profile",
+    description: "Personal introduction and interests",
     href: "https://about.me/stephen_mccarthy_pa",
   },
 ]
