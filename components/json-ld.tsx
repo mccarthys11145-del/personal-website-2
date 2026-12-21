@@ -58,6 +58,7 @@ export function SiteJsonLd() {
         "https://www.linkedin.com/in/stephenmccarthypa",
         "https://about.me/stephen_mccarthy_pa",
         "https://github.com/mccarthys11145-del",
+        "https://substack.com/@stephenmccarthy234466",
         "https://stephenmccarthypa.medium.com/about",
         "https://x.com/smccarthpa11145",
         "https://stephenmccarthypa.brandyourself.com/",

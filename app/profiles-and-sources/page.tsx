@@ -20,12 +20,22 @@ const projects = [
     href: "https://stephen-mccarthy-governance.mccarthys11145.chatgpt.site/",
   },
   {
+    name: "Why two trading days shared one settlement date",
+    description: "A calendar, a rule change and four trades around Memorial Day",
+    href: "https://stephenmccarthy234466.substack.com/p/why-two-trading-days-shared-one-settlement",
+  },
+  {
     name: "ThePsychPA",
     description: "Stephen’s educational videos on mental health and clinical reasoning",
     href: "https://www.youtube.com/@thepsychpa",
   },
 ]
 const profiles = [
+  {
+    name: "Substack",
+    description: "Stephen McCarthy’s research on financial regulation and corporate governance",
+    href: "https://substack.com/@stephenmccarthy234466",
+  },
   {
     name: "Medium",
     description: "Writing on clinical reasoning and evidence",

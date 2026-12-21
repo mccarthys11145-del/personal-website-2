@@ -5,11 +5,11 @@ import { JsonLd } from "@/components/json-ld"
 
 const title = "AuDHD, Psychiatric Ontology, and the Difference Between Naming and Explaining"
 const description =
-  "A critique of diagnostic reification: AuDHD can be useful shorthand, but a psychiatric label cannot serve as the cause of the symptoms used to define it without independent causal evidence."
+  "What does the term AuDHD explain? Stephen McCarthy examines the gap between naming a pattern and finding evidence for what causes it."
 const canonical = "https://www.stephenmccarthypa.com/writing/audhd-psychiatric-ontology"
 
 export const metadata: Metadata = {
-  title,
+  title: "AuDHD and the Limits of Diagnostic Labels",
   description,
   alternates: {
     canonical: "/writing/audhd-psychiatric-ontology",

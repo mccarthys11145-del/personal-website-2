@@ -14,7 +14,7 @@ const modifiedTime = "2026-12-21T17:40:00-05:00"
 const cover = "/media/health-evidence/A2-Poster.jpg"
 
 export const metadata: Metadata = {
-  title,
+  title: "How to Read Health Claims and Evidence",
   description,
   alternates: {
     canonical,

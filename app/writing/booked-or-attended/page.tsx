@@ -7,7 +7,7 @@ import Exercise from "./exercise"
 import styles from "./review.module.css"
 
 const title = "Booked or attended? A clinical AI documentation exercise"
-const description = "Check three fictional records with Stephen McCarthy. See what a booking proves, how a later note changes a handoff and why a score of 3/4 can still require revision."
+const description = "Review three fictional records with Stephen McCarthy. See what a booking proves, how a signed note changes a handoff and why 3/4 can still mean “revise.”"
 const path = "/writing/booked-or-attended"
 const base = "https://www.stephenmccarthypa.com"
 const published = "2026-12-21T15:56:42-05:00"
@@ -26,7 +26,7 @@ const shortVideo = {
   author: { "@id": base + "/#person", "@type": "Person", name: "Stephen McCarthy", url: base + "/about" },
 }
 const share = { url: "/appointment-review.png", width: 1200, height: 630, alt: "Booked or attended? Three fictional records, one decision about the evidence." }
-const defaults = createPageMetadata({ title, description, path })
+const defaults = createPageMetadata({ title: "Booked or attended? A clinical AI exercise", description, path })
 export const metadata: Metadata = {
   ...defaults,
   openGraph: { ...defaults.openGraph, type: "article", publishedTime: published, modifiedTime: updated, authors: [base + "/about"], images: [share] },
