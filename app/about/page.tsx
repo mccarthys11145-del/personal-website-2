@@ -1,5 +1,6 @@
 import Image from "next/image"
 import Link from "next/link"
+import { JsonLd } from "@/components/json-ld"
 import Breadcrumbs from "@/components/breadcrumbs"
 import { createPageMetadata } from "@/lib/site-metadata"
 
@@ -13,13 +14,29 @@ export const metadata = createPageMetadata({
 export default function AboutPage() {
   return (
     <>
+      <JsonLd data={{
+        "@context": "https://schema.org",
+        "@type": "ProfilePage",
+        "@id": "https://www.stephenmccarthypa.com/about#profile",
+        url: "https://www.stephenmccarthypa.com/about",
+        name: "About Stephen McCarthy",
+        dateModified: "2026-12-21T17:40:00-05:00",
+        isPartOf: { "@id": "https://www.stephenmccarthypa.com/#website" },
+        mainEntity: {
+          "@type": "Person",
+          "@id": "https://www.stephenmccarthypa.com/#person",
+          name: "Stephen Thomas McCarthy",
+          alternateName: "Stephen McCarthy",
+          image: "https://www.stephenmccarthypa.com/stephen-mccarthy-portrait.webp",
+        },
+      }} />
       <section className="page-hero section-pad-sm">
         <div className="shell">
           <Breadcrumbs items={[{ label: "Home", href: "/" }, { label: "About" }]} />
           <p className="eyebrow">About</p>
           <h1>Stephen McCarthy</h1>
           <p className="page-deck">
-            Stephen McCarthy is a physician assistant in Allentown, Pennsylvania. His experience spans inpatient
+            Stephen Thomas McCarthy is a physician assistant in Allentown, Pennsylvania. His experience spans inpatient
             psychiatry, outpatient medication management, addiction treatment, and telehealth. He draws on that work
             to evaluate how AI systems document psychiatric care.
           </p>
@@ -66,7 +83,9 @@ export default function AboutPage() {
             </p>
             <p>
               He writes about what psychiatric diagnoses measure, how they guide care, and what it takes to explain
-              a symptom beyond naming it.
+              a symptom beyond naming it. His guide to reading health research includes{" "}
+              <Link className="text-link" href="/writing/how-to-read-health-claims-and-evidence#half-the-risk">Half of what?</Link>,
+              an interactive example of how a 50% lower risk can mean 1, 10 or 100 fewer people per 1,000.
             </p>
             <p><Link className="text-link" href="/professional-record">Physician assistant licensure in Pennsylvania and Utah</Link></p>
           </div>

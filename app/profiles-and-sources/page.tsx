@@ -27,6 +27,16 @@ const projects = [
 ]
 const profiles = [
   {
+    name: "Medium",
+    description: "Writing on clinical reasoning and evidence",
+    href: "https://stephenmccarthypa.medium.com/about",
+  },
+  {
+    name: "X",
+    description: "Short questions about clinical documentation",
+    href: "https://x.com/smccarthpa11145",
+  },
+  {
     name: "GitHub",
     description: "Evaluation examples and research tools",
     href: "https://github.com/mccarthys11145-del",

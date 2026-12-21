@@ -2,14 +2,15 @@ import type { Metadata } from "next"
 import Link from "next/link"
 import Breadcrumbs from "@/components/breadcrumbs"
 import { JsonLd } from "@/components/json-ld"
+import Comparison from "./comparison"
 import styles from "./evidence.module.css"
 
 const title = "How to Read Health Claims and Evidence: Association, Causation, and Uncertainty"
-const description = "A practical guide to reading health research: study design, absolute and relative risk, uncertainty, surrogate outcomes, and the limits of a single result."
+const description = "Compare three examples of a 50% lower risk with an interactive chart and printable handout. Learn how study design and uncertainty shape a health claim."
 const canonical = "https://www.stephenmccarthypa.com/writing/how-to-read-health-claims-and-evidence"
 
 const publishedTime = "2026-10-08T20:00:00-04:00"
-const modifiedTime = "2026-11-10T22:00:00-05:00"
+const modifiedTime = "2026-12-21T17:40:00-05:00"
 const cover = "/media/health-evidence/A2-Poster.jpg"
 
 export const metadata: Metadata = {
@@ -53,14 +54,15 @@ export default function HealthEvidencePage() {
     <article>
       <header className="article-hero section-pad-sm"><div className="article-shell">
         <Breadcrumbs items={[{ label: "Home", href: "/" }, { label: "Writing", href: "/writing" }, { label: "Reading health evidence" }]} />
-        <div className="article-meta top-meta"><span>Reading research</span><time dateTime="2026-10-08">October 8, 2026</time><span>Stephen McCarthy</span></div>
+        <div className="article-meta top-meta"><span>Reading research</span><time dateTime="2026-10-08">October 8, 2026</time><span>Stephen McCarthy</span><time dateTime={modifiedTime}>Interactive example added December 21, 2026</time></div>
         <h1>{title}</h1><p className="article-deck">Keep the conclusion within the study&apos;s reach.</p>
       </div></header>
       <div className="article-shell article-layout">
         <aside className="article-aside" aria-label="Article guide"><div className="aside-card">
           <p className="aside-title">A reading checklist</p><p>Question → design → comparison → size → uncertainty → relevance.</p>
           <p>Examples are hypothetical. This is education about research, not individual medical advice.</p>
-          <a href="#sources-and-review">Sources and examples</a>
+          <p><a className="text-link" href="#half-the-risk">Compare three starting risks</a></p>
+          <p><a className="text-link" href="#sources-and-review">Sources and examples</a></p>
         </div></aside>
         <div className="article-body prose">
           <section aria-labelledby="companion-video">
@@ -105,6 +107,7 @@ export default function HealthEvidencePage() {
             </table>
           </div>
           <p>“Half the risk” and “10 fewer outcomes per 1,000 people over one year” are compatible descriptions. Neither tells you, by itself, whether the intervention is worthwhile. For that, you would also need the outcome&#x27;s importance, the study&#x27;s reliability, possible harms, and the relevance of the participants to the decision.</p>
+          <Comparison />
           <p>Keep comparisons symmetrical. Do not describe a possible benefit with an impressive relative percentage and a possible harm with a small-looking raw count. Translate both to the same population size and time period when the data allow it. If the necessary information is missing, say that the comparison cannot yet be made. This is a reading method, not a reason to manufacture a missing number.</p>
           <h2 id="read-uncertainty-alongside-the-estimate">Read uncertainty alongside the estimate</h2>
           <p>A result such as “10 fewer per 1,000” is an estimate. A confidence interval helps describe its statistical precision under the analysis&#x27;s assumptions. An interval that spans effects with quite different practical meanings deserves attention; the middle value is not the whole result. Cochrane&#x27;s guidance treats imprecision as one part of assessing confidence in a body of evidence, alongside bias, inconsistency, indirectness, and possible publication bias. <a href="https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-14">Cochrane Handbook, chapter 14</a></p>

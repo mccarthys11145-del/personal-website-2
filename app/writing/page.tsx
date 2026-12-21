@@ -42,8 +42,8 @@ export default function WritingPage() {
             <div className="article-card-content">
               <div className="article-meta"><span>Reading research</span><time dateTime="2026-10-08">October 8, 2026</time></div>
               <h2><Link href="/writing/how-to-read-health-claims-and-evidence">How to Read Health Claims and Evidence: Association, Causation, and Uncertainty</Link></h2>
-              <p>A practical method for examining study design, comparing absolute and relative risk, and keeping uncertainty visible. The guide works through a claim that an intervention cut risk in half.</p>
-              <Link className="text-link" href="/writing/how-to-read-health-claims-and-evidence">Read the guide <span aria-hidden="true">→</span></Link>
+              <p>A headline says the risk fell by half. How many fewer people had the outcome? Change the starting count or print all three comparisons. The guide also covers study design and uncertainty.</p>
+              <Link className="text-link" href="/writing/how-to-read-health-claims-and-evidence#half-the-risk">Try the comparison <span aria-hidden="true">→</span></Link>
             </div>
           </article>
 
