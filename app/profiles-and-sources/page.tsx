@@ -8,6 +8,23 @@ export const metadata = createPageMetadata({
   path: "/profiles-and-sources",
 })
 
+const projects = [
+  {
+    name: "TrainWreck Bench",
+    description: "Compare two fictional notes with the same score and different consequences",
+    href: "https://trainwreck-bench.mccarthys11145.chatgpt.site/resources/two-nineties.html",
+  },
+  {
+    name: "Governance and regulatory research",
+    description: "Eight papers, narrated briefings and a board minutes exercise",
+    href: "https://stephen-mccarthy-governance.mccarthys11145.chatgpt.site/",
+  },
+  {
+    name: "ThePsychPA",
+    description: "Stephen’s educational videos on mental health and clinical reasoning",
+    href: "https://www.youtube.com/@thepsychpa",
+  },
+]
 const profiles = [
   {
     name: "GitHub",
@@ -55,13 +72,32 @@ export default function SourcesPage() {
           <p className="eyebrow">Profiles</p>
           <h1>Stephen McCarthy’s professional profiles.</h1>
           <p className="page-deck">
-            These profiles cover McCarthy’s clinical background and practice. For state credentials,
+            Explore McCarthy’s writing, teaching projects and professional background. For state credentials,
             see the <Link className="text-link" href="/professional-record">licensure page</Link>.
           </p>
         </div>
       </section>
 
       <section className="section-pad">
+        <div className="shell">
+          <div className="section-heading compact">
+            <h2>Writing and teaching</h2>
+          </div>
+          <div className="link-card-grid">
+            {projects.map((entry) => (
+              <a className="link-card" href={entry.href} key={entry.href} target="_blank" rel="noopener noreferrer">
+                <span>
+                  <strong>{entry.name}</strong>{" "}
+                  <small>{entry.description}</small>
+                </span>
+                <span aria-hidden="true">↗</span>
+              </a>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="section-pad-sm">
         <div className="shell">
           <div className="section-heading compact">
             <h2>Profiles and practice</h2>
